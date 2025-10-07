@@ -104,3 +104,5 @@ module.exports = emitter;
  *   - `fail`  (test, err) test failed
  *   - `pending`  (test) test pending
  */
+
+// To run the tests, execute "node test-runner.js" in the terminal

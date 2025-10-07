@@ -5,3 +5,6 @@ const db = mongoose.connect(process.env.DB, {
 });
 
 module.exports = db;
+
+
+// mongoose.connect(process.env.DB, { useNewUrlParser: true, useUnifiedTopology: true });
